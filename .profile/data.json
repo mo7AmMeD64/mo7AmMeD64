@@ -1,6 +1,6 @@
 {
- "key": "75eae71f",
- "stars": 159,
+ "key": "e2d6e183",
+ "stars": 161,
  "contributions": 561,
  "repos": 22,
  "followers": 33,
@@ -123,9 +123,13 @@
    {
     "c": 0,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
@@ -141,7 +145,7 @@
    "url": "https://github.com/mo7AmMeD64/cloudSTREAM3",
    "text": "Cloudstream with Material 3 Expressive interface",
    "fork": false,
-   "stars": 55,
+   "stars": 56,
    "language": "Kotlin",
    "topics": []
   },
@@ -150,7 +154,7 @@
    "url": "https://github.com/mo7AmMeD64/cs-ar",
    "text": "اضافات عربية لكلاود ستريم",
    "fork": false,
-   "stars": 45,
+   "stars": 46,
    "language": "Kotlin",
    "topics": [
     "anime",
@@ -169,7 +173,7 @@
    "url": "https://github.com/mo7AmMeD64/cloudSTREAM3",
    "text": "Cloudstream with Material 3 Expressive interface",
    "fork": false,
-   "stars": 55,
+   "stars": 56,
    "language": "Kotlin",
    "topics": []
   },
@@ -178,7 +182,7 @@
    "url": "https://github.com/mo7AmMeD64/cs-ar",
    "text": "اضافات عربية لكلاود ستريم",
    "fork": false,
-   "stars": 45,
+   "stars": 46,
    "language": "Kotlin",
    "topics": [
     "anime",
