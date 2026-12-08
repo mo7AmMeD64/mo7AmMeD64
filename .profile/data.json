@@ -1,6 +1,6 @@
 {
- "key": "f80340cf",
- "stars": 164,
+ "key": "aa9aae8b",
+ "stars": 165,
  "contributions": 560,
  "repos": 21,
  "followers": 33,
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -146,7 +150,7 @@
    "url": "https://github.com/mo7AmMeD64/cs-ar",
    "text": "اضافات عربية لكلاود ستريم",
    "fork": false,
-   "stars": 48,
+   "stars": 49,
    "language": "Kotlin",
    "topics": [
     "anime",
@@ -174,7 +178,7 @@
    "url": "https://github.com/mo7AmMeD64/cs-ar",
    "text": "اضافات عربية لكلاود ستريم",
    "fork": false,
-   "stars": 48,
+   "stars": 49,
    "language": "Kotlin",
    "topics": [
     "anime",
