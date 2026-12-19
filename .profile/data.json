@@ -1,6 +1,6 @@
 {
- "key": "99d06d48",
- "stars": 185,
+ "key": "c5dd3159",
+ "stars": 188,
  "contributions": 594,
  "repos": 22,
  "followers": 33,
@@ -157,7 +157,7 @@
    "url": "https://github.com/mo7AmMeD64/cloudSTREAM3",
    "text": "Cloudstream with Material 3 Expressive interface",
    "fork": false,
-   "stars": 60,
+   "stars": 61,
    "language": "Kotlin",
    "topics": []
   },
@@ -185,7 +185,7 @@
    "url": "https://github.com/mo7AmMeD64/cloudSTREAM3",
    "text": "Cloudstream with Material 3 Expressive interface",
    "fork": false,
-   "stars": 60,
+   "stars": 61,
    "language": "Kotlin",
    "topics": []
   },
@@ -211,7 +211,7 @@
    "url": "https://github.com/mo7AmMeD64/nuvio-plugins",
    "text": "Plugins For Nuvio",
    "fork": false,
-   "stars": 31,
+   "stars": 32,
    "language": "JavaScript",
    "topics": []
   },
@@ -225,20 +225,20 @@
    "topics": []
   },
   {
-   "name": "Nuvio_cinemabox",
-   "url": "https://github.com/mo7AmMeD64/Nuvio_cinemabox",
-   "text": "cinemabox with nuvio lagacy interface",
+   "name": "CloudTV",
+   "url": "https://github.com/mo7AmMeD64/CloudTV",
+   "text": "",
    "fork": false,
    "stars": 7,
    "language": "C",
    "topics": []
   },
   {
-   "name": "CloudTV",
-   "url": "https://github.com/mo7AmMeD64/CloudTV",
-   "text": "",
+   "name": "Nuvio_cinemabox",
+   "url": "https://github.com/mo7AmMeD64/Nuvio_cinemabox",
+   "text": "cinemabox with nuvio lagacy interface",
    "fork": false,
-   "stars": 6,
+   "stars": 7,
    "language": "C",
    "topics": []
   },
