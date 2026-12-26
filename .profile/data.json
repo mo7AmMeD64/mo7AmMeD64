@@ -1,6 +1,6 @@
 {
- "key": "678458f8",
- "stars": 201,
+ "key": "e19ee57c",
+ "stars": 203,
  "contributions": 618,
  "repos": 22,
  "followers": 41,
@@ -211,8 +211,17 @@
    "url": "https://github.com/mo7AmMeD64/nuvio-plugins",
    "text": "Plugins For Nuvio",
    "fork": false,
-   "stars": 33,
+   "stars": 34,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ar_aniyomi",
+   "url": "https://github.com/mo7AmMeD64/ar_aniyomi",
+   "text": "Arabic extensions for aniyomi",
+   "fork": false,
+   "stars": 12,
+   "language": "Kotlin",
    "topics": []
   },
   {
@@ -222,15 +231,6 @@
    "fork": false,
    "stars": 11,
    "language": "C",
-   "topics": []
-  },
-  {
-   "name": "ar_aniyomi",
-   "url": "https://github.com/mo7AmMeD64/ar_aniyomi",
-   "text": "Arabic extensions for aniyomi",
-   "fork": false,
-   "stars": 11,
-   "language": "Kotlin",
    "topics": []
   },
   {
